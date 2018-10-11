@@ -23,10 +23,10 @@ Thank you!
 Please open your curly braces in the same line as the name of the function like
 
 ~~~~
-if (hours < 24 && minutes < 60 && seconds < 60){
+if (hours < 24 && minutes < 60 && seconds < 60) {
     return true;
 } 
-else{
+else {
     return false;
 }
 ~~~~
