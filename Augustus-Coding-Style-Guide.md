@@ -22,14 +22,14 @@ Thank you!
 
 Please open your curly braces in the same line as the name of the function like
 
-`
+~~~~
 if (hours < 24 && minutes < 60 && seconds < 60){
     return true;
 } 
 else{
     return false;
 }
-`
+~~~~
 
 
 ## Header Files
@@ -42,3 +42,5 @@ Correct use of header files can make a huge difference to the readability, size,
 Variables should be defined at the top of the functions or methods, not at the first use. This is just about the readability. Please don't define variables in between!
 
 ## Tab Width
+
+Please use four spaces for a tab. Please don't use normal tabs! Most editors are able to do this for you. Gedit does this by default.
