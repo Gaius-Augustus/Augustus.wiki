@@ -34,7 +34,7 @@ else {
 
 ## Header Files
 
-In general, every .cc file should have an associated .h file. There are some common exceptions, such as unit tests and small .cc files containing just a main() function.
+In general, every .cc file should have an associated .hh file (not a .h file, this has historical reasons and should stay constant). There are some common exceptions, such as unit tests and small .cc files containing just a main() function.
 Correct use of header files can make a huge difference to the readability, size, and performance of your code.
 
 ## Variable Definitions
