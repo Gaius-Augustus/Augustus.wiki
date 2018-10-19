@@ -22,3 +22,30 @@ But please document and describe their functionality, too, as there could be dev
 
 Here is a small example of how a documentation of a class could look like:
 
+~~~~
+/**
+ * nameOfHeader.hh
+ *
+ * @brief a short description of your class. Possibly one to three sentences. Main purpose and functionality
+ * @details a more detailed class description eventually compare with @ref ClassB (here a link to classB is inserted)
+ * 
+ * @copyright Artistic License, see file LICENSE.TXT or https://opensource.org/licenses/artistic-license-1.0
+ * 
+ * @version ńumber of version for example 0.0.0.1
+ * 
+ * @author Name of the Author
+ * 
+ */
+class MyClass {
+public:
+
+    /**
+     * Great Method
+     * 
+     * @param[in] nameOfInputParameter Description of the input parameter(s)
+     * @return nameOfReturnValue Description of the return Value(s);
+     * @see reference to a useful class or method, that is related to this method
+     */
+     
+     int returnValue greatMethod(int input1, char input2);
+~~~~
