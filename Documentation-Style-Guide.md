@@ -16,4 +16,9 @@ The language to use for documentation is English, as it should be for your code,
 
 Descriptions of classes and public methods (please try to avoid functions, as the programming language of the project is C++) should be written in the Header Files. So people don't have to look through the whole implementation to find the documentation or description of a specific class, method, parameter etc.
 Private classes, methods etc should be documented in the .cpp file. As they are not visible from the outside, the developer, who only wants to use the methods doesn't have to know which internal methods are called and when. They won't appear in the Markdown file anyway.
-But please document and describe their functionality, too, as there could be developers who want to understand the inner functionalitiy to improve the methods for example in performance.
+But please document and describe their functionality, too, as there could be developers who want to understand the inner functionality to improve the methods for example in performance.
+
+## Example
+
+Here is a small example of how a documentation of a class could look like:
+
