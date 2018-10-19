@@ -4,7 +4,7 @@ At first:
 Please do document your code! This has become a large project and every developer should be able to read your code and to understand it as fast and clearly as possible. Please see our Programming Style Guidelines, too, which will tell you, how to design your code so it fits into the rest of the project!
 Many thanks in advance!
 
-# How do Document your code!
+# How to Document your code!
 
 Please use Markdown for your Documentation! There are a lot of tutorials and examples out there on the web, so we won't have a big introduction here. Please look it up at your preferred source and have a quick look at a brief introduction if you haven't used Markdown before!
 
