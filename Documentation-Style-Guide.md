@@ -46,6 +46,5 @@ public:
      * @return nameOfReturnValue Description of the return Value(s);
      * @see reference to a useful class or method, that is related to this method
      */
-     
      int returnValue greatMethod(int input1, char input2);
 ~~~~
