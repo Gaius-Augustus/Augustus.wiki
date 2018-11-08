@@ -43,4 +43,4 @@ Variables should be defined at the top of the functions or methods, not at the f
 
 ## Tab Width
 
-Please use four spaces for a tab. Please don't use normal tabs! Most editors are able to do this for you. Gedit does this by default.
+Please use **four spaces for a tab**. Please don't use normal tabs! Most editors are able to do this for you. Gedit does this by default.
