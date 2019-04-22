@@ -1,4 +1,4 @@
 Welcome to the Augustus Wiki!
 
- - [Documentation](https://gaius-augustus.github.io/Augustus/classes.html)
- - [Coding style](Augustus-Coding-Style-Guide)
+ - [documentation](https://gaius-augustus.github.io/Augustus/classes.html), [documentation style](Documentation-Style-Guide)
+ - [coding style](Augustus-Coding-Style-Guide)
